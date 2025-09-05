@@ -1,0 +1,46 @@
+.corpo {
+    background-color: darkgrey;
+    width: 55%;
+    height: 55%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#p1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+#p2 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+#p3 { 
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+#foto {
+    width: 70%;
+    height: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+#p4 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+#foto {
+    text-align: center;
+}
+
+#h {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+}
+
+.lista {
+    font-family: Arial, Helvetica, sans-serif
+}
